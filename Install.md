@@ -1,3 +1,11 @@
+### transparency
+
+```
+Xcompmgr
+transset
+```
+
+
 ### zsh
 
 ```shell
