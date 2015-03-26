@@ -1,12 +1,3 @@
-### transparency
-
-```
-Xcompmgr
-$ echo "xcompmgr -c &" >>~./xprofile
-transset
-```
-
-
 ### zsh
 
 ```shell
@@ -16,3 +7,13 @@ $ curl -L https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh 
 ```
 
 Set theme in .zshrc to "nanotech"
+
+### transparency
+
+```
+Xcompmgr
+$ echo "xcompmgr -c &" >> ~./xprofile
+
+transset
+$ echo "[ -n "$XTERM_VERSION" ] && transset -a >/dev/null" >> ~./.zshrc
+```
