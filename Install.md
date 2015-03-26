@@ -2,6 +2,7 @@
 
 ```
 Xcompmgr
+$ echo "xcompmgr -c &" >>~./xprofile
 transset
 ```
 
