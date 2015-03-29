@@ -17,3 +17,9 @@ $ echo "xcompmgr -c &" >> ~./xprofile
 transset
 $ echo "[ -n "$XTERM_VERSION" ] && transset -a >/dev/null" >> ~./.zshrc
 ```
+
+### xterm config
+
+```
+xrdb -merge ~/.Xresources
+```
