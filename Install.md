@@ -10,7 +10,7 @@ Set theme in .zshrc to "nanotech"
 
 ### transparency
 
-```
+```shell
 Xcompmgr
 $ echo "xcompmgr -c &" >> ~./xprofile
 
@@ -20,6 +20,6 @@ $ echo "[ -n "$XTERM_VERSION" ] && transset -a >/dev/null" >> ~./.zshrc
 
 ### xterm config
 
-```
-xrdb -merge ~/.Xresources
+```shell
+$ xrdb -merge ~/.Xresources
 ```
